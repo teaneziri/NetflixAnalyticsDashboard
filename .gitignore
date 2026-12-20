@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Raw dataset
+data/raw/
+
+# macOS
+.DS_Store
+
+
